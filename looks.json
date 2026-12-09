@@ -997,5 +997,230 @@
     "date": "December 8, 2026",
     "description": "An elegant modest outfit with flowing layers in soft daylight, graceful and stylish.",
     "image": "assets/img/img-111.jpg"
+  },
+  {
+    "title": "Most beautiful Austrian woman with Night Glam Style",
+    "slug": "most-beautiful-austrian-woman-with-night-glam-style",
+    "board_slug": "very-beautiful-and-fashionable-women",
+    "collection": "Very Beautiful and Fashionable Women",
+    "date": "December 9, 2026",
+    "description": "A glamorous night look under warm lights, elegant and eye-catching.",
+    "image": "assets/img/img-112.jpg"
+  },
+  {
+    "title": "Most beautiful Dominican woman with Modern Western Fashion",
+    "slug": "most-beautiful-dominican-woman-with-modern-western-fashion",
+    "board_slug": "beautiful-women-with-modern-fashion",
+    "collection": "Beautiful Women with modern fashion",
+    "date": "December 9, 2026",
+    "description": "A modern western outfit with a smart stylish edge, confident and chic.",
+    "image": "assets/img/img-113.jpg"
+  },
+  {
+    "title": "Most beautiful Cuban woman with Bohemian Chic Style",
+    "slug": "most-beautiful-cuban-woman-with-bohemian-chic-style",
+    "board_slug": "bohemian-chic-fashion",
+    "collection": "Bohemian Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A relaxed bohemian chic outfit in warm daylight, free and pretty.",
+    "image": "assets/img/img-114.jpg"
+  },
+  {
+    "title": "Most beautiful Argentine woman with Casual Chic Style",
+    "slug": "most-beautiful-argentine-woman-with-casual-chic-style",
+    "board_slug": "most-beautiful-womens-casual-chic-fashion",
+    "collection": "Most Beautiful Women's Casual Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A casual chic outfit in soft daylight, relaxed and effortlessly stylish.",
+    "image": "assets/img/img-115.jpg"
+  },
+  {
+    "title": "Most beautiful Bangladeshi woman with Night Glam Style",
+    "slug": "most-beautiful-bangladeshi-woman-with-night-glam-style",
+    "board_slug": "very-beautiful-and-fashionable-women",
+    "collection": "Very Beautiful and Fashionable Women",
+    "date": "December 9, 2026",
+    "description": "A glamorous night look under warm lights, elegant and eye-catching.",
+    "image": "assets/img/img-116.jpg"
+  },
+  {
+    "title": "Most beautiful Georgian woman with Casual Chic Style",
+    "slug": "most-beautiful-georgian-woman-with-casual-chic-style",
+    "board_slug": "most-beautiful-womens-casual-chic-fashion",
+    "collection": "Most Beautiful Women's Casual Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A casual chic outfit in soft daylight, relaxed and effortlessly stylish.",
+    "image": "assets/img/img-117.jpg"
+  },
+  {
+    "title": "Most beautiful Albanian woman with Bohemian Chic Style",
+    "slug": "most-beautiful-albanian-woman-with-bohemian-chic-style",
+    "board_slug": "bohemian-chic-fashion",
+    "collection": "Bohemian Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A soft bohemian chic outfit in gentle daylight, fresh and lovely.",
+    "image": "assets/img/img-118.jpg"
+  },
+  {
+    "title": "Most beautiful Czech woman with Casual Chic Style",
+    "slug": "most-beautiful-czech-woman-with-casual-chic-style",
+    "board_slug": "most-beautiful-womens-casual-chic-fashion",
+    "collection": "Most Beautiful Women's Casual Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A casual chic outfit in bright daylight, fresh and effortlessly pretty.",
+    "image": "assets/img/img-119.jpg"
+  },
+  {
+    "title": "Most beautiful Bahamian woman with Modern Western Fashion",
+    "slug": "most-beautiful-bahamian-woman-with-modern-western-fashion",
+    "board_slug": "beautiful-women-with-modern-fashion",
+    "collection": "Beautiful Women with modern fashion",
+    "date": "December 9, 2026",
+    "description": "A modern western outfit with a smart stylish edge, confident and chic.",
+    "image": "assets/img/img-120.jpg"
+  },
+  {
+    "title": "Most beautiful Armenian woman with Street Style Fashion",
+    "slug": "most-beautiful-armenian-woman-with-street-style-fashion",
+    "board_slug": "beautiful-women-with-modern-fashion",
+    "collection": "Beautiful Women with modern fashion",
+    "date": "December 9, 2026",
+    "description": "A bold street style outfit on a city street, trendy and confident.",
+    "image": "assets/img/img-121.jpg"
+  },
+  {
+    "title": "Most beautiful Azerbaijani woman with Bohemian Chic Style",
+    "slug": "most-beautiful-azerbaijani-woman-with-bohemian-chic-style",
+    "board_slug": "bohemian-chic-fashion",
+    "collection": "Bohemian Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A bohemian chic outfit with soft layers in warm light, relaxed and pretty.",
+    "image": "assets/img/img-122.jpg"
+  },
+  {
+    "title": "Most beautiful Belizean woman with Casual Chic Style",
+    "slug": "most-beautiful-belizean-woman-with-casual-chic-style",
+    "board_slug": "most-beautiful-womens-casual-chic-fashion",
+    "collection": "Most Beautiful Women's Casual Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A casual chic outfit in soft daylight, relaxed and effortlessly stylish.",
+    "image": "assets/img/img-123.jpg"
+  },
+  {
+    "title": "Most beautiful Algerian woman with Bohemian Chic Style",
+    "slug": "most-beautiful-algerian-woman-with-bohemian-chic-style",
+    "board_slug": "bohemian-chic-fashion",
+    "collection": "Bohemian Chic Fashion",
+    "date": "December 9, 2026",
+    "description": "A bohemian chic outfit in warm daylight, relaxed and beautiful.",
+    "image": "assets/img/img-124.jpg"
+  },
+  {
+    "title": "Most beautiful Croatian woman with Crystal Couture Style",
+    "slug": "most-beautiful-croatian-woman-with-crystal-couture-style",
+    "board_slug": "crystal-couture",
+    "collection": "women with Crystal couture outfits",
+    "date": "December 9, 2026",
+    "description": "A sparkling crystal couture outfit in soft light, glamorous and elegant.",
+    "image": "assets/img/img-125.jpg"
+  },
+  {
+    "title": "Most beautiful Polish woman with Night Glam Style",
+    "slug": "most-beautiful-polish-woman-with-night-glam-style",
+    "board_slug": "very-beautiful-and-fashionable-women",
+    "collection": "Very Beautiful and Fashionable Women",
+    "date": "December 9, 2026",
+    "description": "A glamorous night outfit under warm lights, elegant and striking.",
+    "image": "assets/img/img-126.jpg"
+  },
+  {
+    "title": "Most beautiful French woman with Party Dress Style",
+    "slug": "most-beautiful-french-woman-with-party-dress-style",
+    "board_slug": "party-dresses-for-women",
+    "collection": "Party Dresses for Women",
+    "date": "December 9, 2026",
+    "description": "A pretty party dress in warm light, fun and elegant for a night out.",
+    "image": "assets/img/img-127.jpg"
+  },
+  {
+    "title": "Most beautiful Italian woman with Handbag Style",
+    "slug": "most-beautiful-italian-woman-with-handbag-style",
+    "board_slug": "women-s-handbags-and-accessories",
+    "collection": "Women's Handbags and Accessories",
+    "date": "December 9, 2026",
+    "description": "A chic handbag with a stylish outfit, polished and elegant.",
+    "image": "assets/img/img-128.jpg"
+  },
+  {
+    "title": "Most beautiful French woman with Hairstyle Fashion",
+    "slug": "most-beautiful-french-woman-with-hairstyle-fashion",
+    "board_slug": "women-s-hairstyles",
+    "collection": "Women's Hairstyles",
+    "date": "December 9, 2026",
+    "description": "A beautiful hairstyle with a chic outfit in soft light, fresh and pretty.",
+    "image": "assets/img/img-129.jpg"
+  },
+  {
+    "title": "Most beautiful Italian woman with Makeup Look",
+    "slug": "most-beautiful-italian-woman-with-makeup-look",
+    "board_slug": "women-s-makeup-and-beauty-looks",
+    "collection": "Women's Makeup and Beauty Looks",
+    "date": "December 9, 2026",
+    "description": "A soft beautiful makeup look in gentle light, fresh and glowing.",
+    "image": "assets/img/img-130.jpg"
+  },
+  {
+    "title": "Most beautiful Spanish woman with Jewelry Style",
+    "slug": "most-beautiful-spanish-woman-with-jewelry-style",
+    "board_slug": "women-s-jewelry-style",
+    "collection": "Women's Jewelry Style",
+    "date": "December 9, 2026",
+    "description": "Elegant jewelry with a chic outfit in soft light, graceful and pretty.",
+    "image": "assets/img/img-131.jpg"
+  },
+  {
+    "title": "Most beautiful German woman with Traditional Dress Style",
+    "slug": "most-beautiful-german-woman-with-traditional-dress-style",
+    "board_slug": "women-s-traditional-dresses",
+    "collection": "Women's Traditional Dresses",
+    "date": "December 9, 2026",
+    "description": "A beautiful traditional dress in warm light, graceful and timeless.",
+    "image": "assets/img/img-132.jpg"
+  },
+  {
+    "title": "Most beautiful Korean woman with Activewear Style",
+    "slug": "most-beautiful-korean-woman-with-activewear-style",
+    "board_slug": "women-s-activewear-style",
+    "collection": "Women's Activewear Style",
+    "date": "December 9, 2026",
+    "description": "A sporty activewear outfit in bright daylight, fresh and energetic.",
+    "image": "assets/img/img-133.jpg"
+  },
+  {
+    "title": "Most beautiful Italian woman with Spring Fashion Style",
+    "slug": "most-beautiful-italian-woman-with-spring-fashion-style",
+    "board_slug": "women-s-spring-fashion",
+    "collection": "Women's Spring Fashion",
+    "date": "December 9, 2026",
+    "description": "A light spring outfit in soft sunshine, fresh and breezy.",
+    "image": "assets/img/img-134.jpg"
+  },
+  {
+    "title": "Most beautiful French woman with Autumn Fashion Style",
+    "slug": "most-beautiful-french-woman-with-autumn-fashion-style",
+    "board_slug": "women-s-autumn-fashion",
+    "collection": "Women's Autumn Fashion",
+    "date": "December 9, 2026",
+    "description": "A warm autumn outfit in soft golden light, cosy and stylish.",
+    "image": "assets/img/img-135.jpg"
+  },
+  {
+    "title": "Most beautiful Danish woman with Coat Fashion",
+    "slug": "most-beautiful-danish-woman-with-coat-fashion",
+    "board_slug": "women-s-coats-and-jackets",
+    "collection": "Women's Coats and Jackets",
+    "date": "December 9, 2026",
+    "description": "A stylish coat over a chic outfit in soft daylight, warm and elegant.",
+    "image": "assets/img/img-136.jpg"
   }
 ]
